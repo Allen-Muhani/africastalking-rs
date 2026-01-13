@@ -57,11 +57,11 @@ pub struct AirtimeRecipient {
 }
 
 impl AirtimeRecipient {
-    pub fn new<S: Into<String>>(phone_number: S, amount: u128, currency: Currency) -> Self {
+    pub fn new<S: Into<String>>(phone_number: S, amount: S, currency: Currency) -> Self {
         Self {
             phone_number: phone_number.into(),
             // currency_code: currency.as_str().to_string(),
-            amount: amount.to_string() + " " + currency.as_str(),
+            amount: amount.into() + " " + currency.as_str(),
         }
     }
 }

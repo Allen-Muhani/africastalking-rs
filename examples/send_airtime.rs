@@ -27,7 +27,7 @@ async fn main() -> Result<()> {
         user_name: "rust-sdk".to_string(),
         recipients: vec![AirtimeRecipient::new(
             "+254717135176",
-            5,
+            "5",
             africastalking::Currency::Kes,
         )],
     };
